@@ -9,7 +9,7 @@ volume: 6
 
 ---
 
-## Toward 6 December 2026 — the draft agenda, held here until the meeting
+## Toward 20 December 2026 (moved from 6 December) — the draft agenda, held here until the meeting
 
 *This paragraph holds agenda items as they gather during the month, so that the agenda is the Council's and not mine alone. It is a draft, not a record: the meeting's own entry replaces it. November is skipped, since its first Sunday fell only a week after the October meeting. The first three items carry over from 25 October, which did not reach them.*
 
